@@ -77,7 +77,12 @@
       "link": "https://cdnbbsr.s3waas.gov.in/s3dd28e50635038e9cf3a648c2dd17ad0a/uploads/2026/06/202606061507885008.pdf"
     }
   ],
-  "FOT DU": [],
+  "FOT DU": [
+    {
+      "title": "Schedule",
+      "link": "https://drive.google.com/file/d/1sZ4DbcNHX0r7K5q2iMs-_CBoNImyVJN_/view?usp=sharing"
+    }
+  ],
   "GGSIPU": [
     {
       "title": "/ Government of Delhi",
@@ -170,11 +175,11 @@
   ],
   "_youtube": {
     "Ram Roop Sharma": [
+      "https://www.youtube.com/shorts/bC53ZxeCsnU",
+      "https://www.youtube.com/shorts/hxtLx0nyJRE",
       "https://www.youtube.com/shorts/gmG_Yz-AYug",
       "https://www.youtube.com/shorts/0WWl5tDKAAU",
-      "https://www.youtube.com/watch?v=g0Sz4HGIObE",
-      "https://www.youtube.com/watch?v=7QItQ5hBWmg",
-      "https://www.youtube.com/watch?v=d2CpSNYfeOo"
+      "https://www.youtube.com/watch?v=g0Sz4HGIObE"
     ],
     "Vashisht Academy": [
       "https://www.youtube.com/watch?v=-R4Dg6-kQco",
