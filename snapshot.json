@@ -77,12 +77,7 @@
       "link": "https://cdnbbsr.s3waas.gov.in/s3dd28e50635038e9cf3a648c2dd17ad0a/uploads/2026/06/202606061507885008.pdf"
     }
   ],
-  "FOT DU": [
-    {
-      "title": "Schedule",
-      "link": "https://drive.google.com/file/d/1sZ4DbcNHX0r7K5q2iMs-_CBoNImyVJN_/view?usp=sharing"
-    }
-  ],
+  "FOT DU": [],
   "GGSIPU": [
     {
       "title": "/ Government of Delhi",
@@ -97,20 +92,20 @@
       "link": "https://ipu.admissions.nic.in/seat-intake-2025-2026/"
     },
     {
+      "title": "SCHEDULE OFFLINE COUNSELLING FOR MASTER OF PROSTHETICS AND ORTHOTICS (MPO) (CODE-109) FOR THE A.S.2026-27_dated-15.12.2026.",
+      "link": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/202612151003739253.pdf"
+    },
+    {
+      "title": "SCHEDULE OF 2ND ROUND OF OFFLINE COUNSELLING FOR ADMISSION IN POSTGRADUATE AYURVEDA COURSES (CODE-196) (THROUGH AIAPPGET 2026)_dated-15.12.2026.",
+      "link": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/202612151060886552.pdf"
+    },
+    {
       "title": "Public Advisory regarding verification of the authenticity and recognition status of educational institutes before seeking admission or engaging in any dealing- reg._dated-11.12.2026",
       "link": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/202612111550270703.pdf"
     },
     {
       "title": "No Admission in Bachelor of Science in Emergency and Trauma Care Technology (B.Sc. EMTT) Programme (Code 164) for the Academic Session 2026-27_dated-10.12.2026.",
       "link": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/20261210313971396.pdf"
-    },
-    {
-      "title": "Refund of Balance Fee deposited by the Candidates in affiliated Colleges towards Withdrawal of Admission during Academic Session 2026-27_dated 10.12.2026.",
-      "link": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/20261210111756679.pdf"
-    },
-    {
-      "title": "LIST OF CANDIDATE ADMITTED DURING 1ST COUNSELLING IN THE PROGRAMME PGHC (CODE 700)_dated-01.12.2026",
-      "link": "https://cdnbbsr.s3waas.gov.in/s3ea119a40c1592979f51819b0bd38d39d/uploads/2026/12/20261201614777498.pdf"
     },
     {
       "title": "UG Admission Brochure 2026-2027 New",
@@ -166,13 +161,61 @@
     }
   ],
   "_youtube": {
-    "Ram Roop Sharma": [],
-    "Vashisht Academy": [],
-    "Vedantu JEE Made Ejee": [],
-    "Motion Online JEE": [],
-    "STBG Academy": [],
-    "9star Academy": [],
-    "Allen JEE": [],
-    "Motion NV Sir": []
+    "Ram Roop Sharma": [
+      "https://www.youtube.com/shorts/Lxg_vIY60ck",
+      "https://www.youtube.com/watch?v=-GT0YWFT0Xs",
+      "https://www.youtube.com/shorts/zOCKkgCPH8o",
+      "https://www.youtube.com/shorts/NTNsJU09h4w",
+      "https://www.youtube.com/shorts/DwqvqcEYaPY"
+    ],
+    "Vashisht Academy": [
+      "https://www.youtube.com/watch?v=-R4Dg6-kQco",
+      "https://www.youtube.com/watch?v=pmt1ieVeuzE",
+      "https://www.youtube.com/shorts/EigbryhqkaI",
+      "https://www.youtube.com/watch?v=T55WGYmwRP4",
+      "https://www.youtube.com/watch?v=2POnAfLn5Wc"
+    ],
+    "Vedantu JEE Made Ejee": [
+      "https://www.youtube.com/watch?v=NzvPfBl4uow",
+      "https://www.youtube.com/watch?v=hH70equW1ZE",
+      "https://www.youtube.com/shorts/BJ5aWKFV7zI",
+      "https://www.youtube.com/watch?v=O47kLSWt_Tw",
+      "https://www.youtube.com/shorts/cKD_4q8o0UY"
+    ],
+    "Motion Online JEE": [
+      "https://www.youtube.com/shorts/U4W8oEC-Z50",
+      "https://www.youtube.com/shorts/00Nfo6_8OOM",
+      "https://www.youtube.com/shorts/Em72R_JO8_w",
+      "https://www.youtube.com/shorts/45UYlLhSp1o",
+      "https://www.youtube.com/shorts/6Q88qe920ho"
+    ],
+    "STBG Academy": [
+      "https://www.youtube.com/shorts/CjN-O4l9-fg",
+      "https://www.youtube.com/shorts/UNBXAYNCYZM",
+      "https://www.youtube.com/shorts/E1M2aSUsq5o",
+      "https://www.youtube.com/shorts/ThNXvAhpEo4",
+      "https://www.youtube.com/shorts/Jqz9Seq_lEc"
+    ],
+    "9star Academy": [
+      "https://www.youtube.com/shorts/ByN0o7l9aqM",
+      "https://www.youtube.com/watch?v=ZSbgY6gksxc",
+      "https://www.youtube.com/shorts/fDjsj_QYD_Q",
+      "https://www.youtube.com/watch?v=J8CFfLqk60U",
+      "https://www.youtube.com/watch?v=Xb9_iWAvgX0"
+    ],
+    "Allen JEE": [
+      "https://www.youtube.com/watch?v=ntxqeYv1Zt8",
+      "https://www.youtube.com/shorts/EOkDrwkm69Q",
+      "https://www.youtube.com/shorts/kjGyVSfeJok",
+      "https://www.youtube.com/shorts/B9tXNp56w5U",
+      "https://www.youtube.com/shorts/mc3Gtjc-fqk"
+    ],
+    "Motion NV Sir": [
+      "https://www.youtube.com/shorts/lVSLjKy4Vto",
+      "https://www.youtube.com/shorts/6YDmJ_metxg",
+      "https://www.youtube.com/shorts/Csq4Qg6bxVg",
+      "https://www.youtube.com/shorts/4ds4TBW8GiY",
+      "https://www.youtube.com/shorts/6FM7ntFhj6o"
+    ]
   }
 }
